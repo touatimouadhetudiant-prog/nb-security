@@ -579,7 +579,6 @@ img {
 
 /* Cards */
 
-.services-grid,
 .works-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -599,6 +598,7 @@ img {
 }
 
 .service-card {
+  width: 100%;
   min-height: 360px;
   padding: 30px;
   border-radius: var(--radius-lg);
@@ -1305,9 +1305,6 @@ textarea:focus {
     background: rgba(255, 255, 255, 0.06);
   }
 
-  .services-grid {
-    grid-template-columns: 1fr;
-  }
 
   .service-card {
     min-height: auto;
@@ -1340,7 +1337,6 @@ textarea:focus {
     height: 48px;
     max-width: 145px;
   }
-}
 
   .call-btn {
     display: none;
@@ -1430,6 +1426,8 @@ textarea:focus {
     bottom: 16px;
     font-size: 1.6rem;
   }
+}
+
   .instagram {
   border-color: rgba(225, 48, 108, 0.28);
   background:
